@@ -26,7 +26,7 @@
 
 ## כללים
 
-- נגמרו המים? יוצאים מההפגנה, חוזרים לחפ"ק האחורי ועוצרים במסגרת הצהובה.
+- נגמרו המים? יוצאים מההפגנה, חוזרים לחפ"ק האחורי ועוצרים ליד המיכלית.
 - לא יורים על עיתונאים, על צוותי מד"א או על פצועים. זו פסילה.
 
 ## מקשים
@@ -38,7 +38,8 @@
 | C או 1-4 | מצלמה: מרדף, מלמעלה, קבינה, תותח |
 | Q / E או גלגלת | החלפת נוזל |
 | F | כריזה |
-| T / G / Y | קו היס"מ / דחיפת מג"ב / פרשים |
+| לחצן אמצעי או Tab | לוח פיקוד לכוחות |
+| T / G / Y | קיצורים: יס"מ לפניי / מג"ב תוקף / פרשים |
 | H / R / Esc | צופר / חילוץ לכביש / הפסקה |
 
 ![צהריים באיילון](shots/day.jpg)
@@ -47,7 +48,7 @@
 
 Download the zip from **Releases**, extract the whole folder and run `Machtazit2000.exe`. Windows 10/11 64-bit and a Vulkan graphics card are required. The file is not code-signed, so Windows may show a warning: compare the SHA-256 on the release page first, then choose **More info** and **Run anyway**. This is an early version and the interface is in Hebrew.
 
-WASD drives, the mouse aims and fires, C changes the camera, Q/E changes the liquid, Esc pauses.
+WASD drives, the mouse aims and fires, C changes the camera, Q/E or the wheel changes the liquid, the middle button opens the command board, Esc pauses.
 
 ## קרדיטים ורישיונות
 
