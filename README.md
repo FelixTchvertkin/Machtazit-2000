@@ -1,14 +1,14 @@
 # מכת״זית 2000
 
-סאטירה על החברה הישראלית, מתוך משאית מים שלא אכפת לה מי עומד מולה. כולם נרטבים, אף אחד לא נפגע.
+סאטירה על החברה הישראלית, מתוך משאית מים שלא אכפת לה מי עומד מולה. כולם נרטבים, ובמקרה הכי גרוע רואים כוכבים.
 
-***Machtazit 2000**: a satirical water-cannon simulator on Tel Aviv's Ayalon highway. Everybody gets wet, nobody gets hurt. The game is in Hebrew. [English below](#english).*
+***Machtazit 2000**: a satirical water-cannon simulator on Tel Aviv's Ayalon highway. Everybody gets wet, and the worst that happens is seeing stars. The game is in Hebrew. [English below](#english).*
 
 ![לילה באיילון](shots/night.jpg)
 
 ## הורדה
 
-1. נכנסים ל-**Releases** בצד העמוד ומורידים את `Machtazit-2000-0.1.3-win64.zip` (כ-425MB).
+1. נכנסים ל-**Releases** בצד העמוד ומורידים את `Machtazit-2000-0.1.6-win64.zip` (כ-425MB).
 2. מחלצים את כל התיקייה ומפעילים את `Machtazit2000.exe`. אין התקנה.
 3. Windows עשוי להציג "Windows protected your PC", כי הקובץ לא חתום דיגיטלית. אפשר להשוות קודם את הקובץ ל-SHA-256 שבדף הגרסה, ואז ללחוץ **More info** ו-**Run anyway**.
 
@@ -27,7 +27,25 @@
 ## כללים
 
 - נגמרו המים? יוצאים מההפגנה, חוזרים לחפ"ק האחורי ועוצרים ליד המיכלית.
-- לא יורים על עיתונאים, על צוותי מד"א או על פצועים. זו פסילה.
+- לא יורים על צוותי מד"א, על פצועים או על עיתונאים שעומדים בצד. זו פסילה.
+- **השטח**: הכביש מחולק לחמישה קטעים. קו התקיפה מחושב לפי צפיפות הקהל, רוחב הכביש ומאזן הכוחות. ברמה הקשה המפגינים תוקפים, והקו יכול לזוז גם אחורה.
+- **חסימות**: מפגינים גוררים לכביש פחים, גדרות מפורקות ועמודי תמרורים. הם מאטים את המכתזית, והשוטרים מפנים אותם.
+- **עיתונאים וסקרנים**: מי שעומד בצד מוגן. צלם שנכנס לתוך הקהל לקח סיכון, ומותר להרטיב אותו.
+- **דירוג**: הציון בנוי מפתיחת הציר, מהירות, ניקיון כפיים, הכוחות שנשארו ואמון הקהל. הוא קובע את הכוכבים ואת התקציב לשדרוגים.
+
+## נוזלים
+
+| נוזל | עוצמה | מה קורה למפגין |
+|---|---|---|
+| מים | בינונית | מתקפל ונופל. שוטף כל נוזל אחר |
+| בואש | חלשה | הופך למוקד ריח, והחברים מתרחקים ממנו |
+| קצף | הכי עדינה | מחליק, ואז נתקע כאיש שלג לכמה שניות |
+| צבע כחול | בינונית | מתכווץ לדרדס שמח והולך לכפר |
+| קפה קר | חזקה | רועד, ואז רץ הביתה כפול מהר |
+| לימונענע | הכי חלשה | צומחת לו נענע, נרגע והולך בלי לחזור |
+| מרק עוף | הכי חזקה | קניידל בתרדמת. מקרוב עלול להישלח למד"א |
+
+סילון חזק מקרוב יכול לפצוע: המפגין יושב עם כוכבים מעל הראש, בלי דם, ומחכה לצוות מד"א. זה מוריד ניקוד ומעלה את החקירה.
 
 ## מקשים
 
@@ -39,6 +57,8 @@
 | Q / E או גלגלת | החלפת נוזל |
 | F | כריזה |
 | לחצן אמצעי או Tab | לוח פיקוד לכוחות |
+| M | מפת השטח: צפיפות, קו החזית וקטעים. לחיצה על הכביש קובעת איפה הקו |
+| B | מילוי מים: הכוחות מפנים דרך אחורה ומחזיקים את הקו עד שחוזרים |
 | T / G / Y | קיצורים: יס"מ לפניי / מג"ב תוקף / פרשים |
 | H / R / Esc | צופר / חילוץ לכביש / הפסקה |
 
@@ -48,7 +68,13 @@
 
 Download the zip from **Releases**, extract the whole folder and run `Machtazit2000.exe`. Windows 10/11 64-bit and a Vulkan graphics card are required. The file is not code-signed, so Windows may show a warning: compare the SHA-256 on the release page first, then choose **More info** and **Run anyway**. This is an early version and the interface is in Hebrew.
 
-WASD drives, the mouse aims and fires, C changes the camera, Q/E or the wheel changes the liquid, the middle button opens the command board, Esc pauses.
+WASD drives, the mouse aims and fires, C changes the camera, Q/E or the wheel changes the liquid, the middle button opens the command board, M opens the territory map, B sends you to refill, Esc pauses.
+
+## רעיונות ומקורות למפת השטח
+
+- מפות השפעה: [GameDev.net](https://www.gamedev.net/articles/programming/artificial-intelligence/the-core-mechanics-of-influence-mapping-r2799), [Game AI Pro 2, פרק 30](https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter30_Modular_Tactical_Influence_Maps.pdf), וקו חזית מתוך מפה כזאת: [arXiv 2507.19193](https://arxiv.org/html/2507.19193v1).
+- שטח בין שוטרים למפגינים: [RIOT: Civil Unrest](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/RiotCivilUnrest). קטעים שמחוברים לבסיס: [Company of Heroes 2](https://www.gamepressure.com/companyofheroes2/territory/ze516b).
+- צפיפות קהל: [arXiv physics/0701203](https://arxiv.org/pdf/physics/0701203), [arXiv 1402.7011](https://arxiv.org/pdf/1402.7011).
 
 ## קרדיטים ורישיונות
 
