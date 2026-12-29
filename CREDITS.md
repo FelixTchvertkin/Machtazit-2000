@@ -12,6 +12,7 @@
 | Recorded sounds | [BigSoundBank](https://bigsoundbank.com) by Joseph Sardin; truck horn by Pierre Sibanarco | CC0 |
 | Font | Rubik (`licenses/Rubik-OFL.txt` in the zip) | SIL OFL 1.1 |
 | Jerusalem elevation | NASA SRTM | public domain |
+| Cars, vans, police vehicles and the prison truck | purchased models, reworked for this game (paint, plates, light bars, simplified versions) | licensed to the author, not for reuse |
 | Water cannon truck | model by the author of the game | all rights reserved |
 
-Code, shaders, vehicles, synthesised sounds and signs were made for this project. All rights reserved.
+Code, shaders, the train, the other vehicles, synthesised sounds and signs were made for this project. All rights reserved.
