@@ -45,11 +45,11 @@
 
 ## התקנה
 
-1. מורידים את `Machtazit-2000-0.1.9-win64.zip` מ[דף הגרסה האחרונה](https://github.com/FelixTchvertkin/Machtazit-2000/releases/latest) (כ-465MB).
+1. מורידים את `Machtazit-2000-0.1.9R1-win64.zip` מ[דף הגרסה האחרונה](https://github.com/FelixTchvertkin/Machtazit-2000/releases/latest) (כ-465MB).
 2. מחלצים את כל התיקייה ומפעילים את `Machtazit2000.exe`. אין התקנה.
 3. Windows עשוי להציג "Windows protected your PC", כי הקובץ לא חתום דיגיטלית. אפשר להשוות קודם את הקובץ ל-SHA-256 שבדף הגרסה, ואז ללחוץ **More info** ו-**Run anyway**.
 
-צריך Windows 10 או 11 של 64 ביט וכרטיס מסך שתומך ב-Vulkan. זו גרסה מוקדמת. אם המשחק איטי, מורידים איכות ב**הגדרות**.
+צריך Windows 10 או 11 של 64 ביט וכרטיס מסך שתומך ב-Vulkan. זו גרסה מוקדמת. את התפריטים אפשר להחליף לאנגלית בכפתור **English** בתפריט הראשי. אם המשחק איטי, מורידים איכות ב**הגדרות**.
 
 ## מקשים
 
@@ -129,7 +129,7 @@ Machtazit 2000 is a satirical water-cannon simulator set on Tel Aviv's Ayalon hi
 - Command riot police, border police, officers and horses on a tight shift budget
 - HaShalom interchange built from real map data, day and night, in both directions
 
-**[Download for Windows](https://github.com/FelixTchvertkin/Machtazit-2000/releases/latest)**, extract the whole folder and run `Machtazit2000.exe`. Windows 10/11 64-bit and a Vulkan graphics card are required. The file is not code-signed, so Windows may show a warning: compare the SHA-256 on the release page first, then choose **More info** and **Run anyway**. This is an early version and the interface is in Hebrew.
+**[Download for Windows](https://github.com/FelixTchvertkin/Machtazit-2000/releases/latest)**, extract the whole folder and run `Machtazit2000.exe`. Windows 10/11 64-bit and a Vulkan graphics card are required. The file is not code-signed, so Windows may show a warning: compare the SHA-256 on the release page first, then choose **More info** and **Run anyway**. This is an early version. Press **English** in the main menu for English menus; radio, signs and chants stay in Hebrew.
 
 WASD drives, the mouse aims and fires, C changes the camera, Q/E or the wheel changes the liquid, the middle button opens the command board, K arrests and N talks to a leader, M opens the territory map, B sends you to refill, Esc pauses.
 
