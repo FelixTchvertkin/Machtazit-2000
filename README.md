@@ -6,6 +6,8 @@
 
 ### [⬇️ להורדת המשחק ל-Windows, בחינם](https://github.com/FelixTchvertkin/Machtazit-2000/releases/latest)
 
+[🎮 או מ-itch.io](https://ftxdes.itch.io/machtazit-2000)
+
 [מה זה](#מה-זה) · [רמות](#רמות-קושי) · [מקשים](#מקשים) · [התקנה](#התקנה) · [English](#english)
 
 ![סילון המים בלילה באיילון](shots/play.gif)
@@ -129,7 +131,7 @@ Machtazit 2000 is a satirical water-cannon simulator set on Tel Aviv's Ayalon hi
 - Command riot police, border police, officers and horses on a tight shift budget
 - HaShalom interchange built from real map data, day and night, in both directions
 
-**[Download for Windows](https://github.com/FelixTchvertkin/Machtazit-2000/releases/latest)**, extract the whole folder and run `Machtazit2000.exe`. Windows 10/11 64-bit and a Vulkan graphics card are required. The file is not code-signed, so Windows may show a warning: compare the SHA-256 on the release page first, then choose **More info** and **Run anyway**. This is an early version. Press **English** in the main menu for English menus; radio, signs and chants stay in Hebrew.
+**[Download for Windows](https://github.com/FelixTchvertkin/Machtazit-2000/releases/latest)** (also on [itch.io](https://ftxdes.itch.io/machtazit-2000)), extract the whole folder and run `Machtazit2000.exe`. Windows 10/11 64-bit and a Vulkan graphics card are required. The file is not code-signed, so Windows may show a warning: compare the SHA-256 on the release page first, then choose **More info** and **Run anyway**. This is an early version. Press **English** in the main menu for English menus; radio, signs and chants stay in Hebrew.
 
 WASD drives, the mouse aims and fires, C changes the camera, Q/E or the wheel changes the liquid, the middle button opens the command board, K arrests and N talks to a leader, M opens the territory map, B sends you to refill, Esc pauses.
 
