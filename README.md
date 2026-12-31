@@ -47,7 +47,7 @@
 
 ## התקנה
 
-1. מורידים את `Machtazit-2000-0.1.9R1-win64.zip` מ[דף הגרסה האחרונה](https://github.com/FelixTchvertkin/Machtazit-2000/releases/latest) (כ-465MB).
+1. מורידים את `Machtazit-2000-0.2.0-win64.zip` מ[דף הגרסה האחרונה](https://github.com/FelixTchvertkin/Machtazit-2000/releases/latest) (כ-490MB).
 2. מחלצים את כל התיקייה ומפעילים את `Machtazit2000.exe`. אין התקנה.
 3. Windows עשוי להציג "Windows protected your PC", כי הקובץ לא חתום דיגיטלית. אפשר להשוות קודם את הקובץ ל-SHA-256 שבדף הגרסה, ואז ללחוץ **More info** ו-**Run anyway**.
 
